@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Interactive Photo Gallery</title>
+  <link rel="stylesheet" href="gallery.css">
+  <script src="gallery.js"></script>
+</head>
+<body onload="addTabFocus()">
+  <main>
+    <h1>Accessible Interactive Photo Gallery</h1>
+
+    <div id="image">
+      Hover over or focus on an image below to display here.
+    </div>
+
+    <div class="gallery-grid">
+      <img class="preview" src="images/BaconGallupPark.jpg" alt="Brown Labradoodle sitting next to a bear statue in Gallup Park" onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+
+      <img class="preview" src="images/bend_in_the_road.png" alt="Purple tree standing beside green trees along a curving road" onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+
+      <img class="preview" src="images/pink_blossoms.png" alt="Small pink blossoms blooming on a green-leaved branch" onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+
+      <img class="preview" src="images/blooming_trees.png" alt="Brown Labradoodle sitting in front of white and purple blooming trees" onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+
+      <img class="preview" src="images/tulips.png" alt="Bright red tulips blooming in front of a garden light" onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+
+      <img class="preview" src="images/munising.jpg" alt="Small waterfall flowing over rocks surrounded by forest in Munising" onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+    </div>
+  </main>
+</body>
+</html>
